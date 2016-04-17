@@ -12,7 +12,7 @@ Before you make your first contribution, I’d suggest taking Batavia for a spin
 
 If you get stuck, let me know and I’ll help you out. And if you get stuck, that will also point to your first contribution - work out what instructions would have made you *not* get stuck, and contribute an update to the README.
 
-Once you’ve got Batavia working, you’ll be ready to make your first code contribution. 
+Once you’ve got Batavia working, you’ll be ready to make your first code contribution. The [contribution guide](http://batavia.readthedocs.org/en/latest/internals/contributing.html) will guide you through the process of setting up your development environment. Work through that guide until you can run the Batavia test suite - once you've been able to run the test suite without any failures, you're ready to add some new code to the Batavia codebase.
 
 In order to implement a full Python virtual machine, Batavia needs to implement all the eccentricities of Python behaviour. For example, Python allows you to multiply a string by an integer, resulting in a duplicated string (e.g., “foo” * 3 => “foofoofoo”). Javascript behavior can be quite different, depending on circumstances - so we need to provide a library that implements the desired Python beheavior.
 
