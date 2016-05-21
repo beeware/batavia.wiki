@@ -1,4 +1,22 @@
-So you want to contribute to an Open Source project, but you don't know how? No problem - Batavia is a perfect place to start.
+So you want to contribute to an Open Source project, but you don't know how? No problem - Batavia is a great place to start.
+
+Imposter syndrome
+-----------------
+
+There may be a little voice inside your head that is telling you that you're not ready; that you need to do one more tutorial; that you aren't ready to be an open source contributor. After all, you're just a beginner. What could you *possibly* offer a project like this one?
+
+I assure you - the little voice in your head is wrong. If you can write code *at all*, you can contribute to open source.
+
+You're not the first person to have those thoughts, either. Even the members of the core team of this project have these thoughts from time to time. It's called "imposter syndrome", and it's a really common problem. The good news is - we're here to help you get over it.
+
+This tutorial exists to make sure you know exactly what process you have to follow in order to get your patch merged. In addition to these procedural instructions, this project has a [Code of Conduct](http://pybee.org/contributing/). This Code of Conduct is there to give you confidence that no matter what mistakes you make, you'll be treated with respect. Everyone makes mistakes - that's a natural part of learning. Our pledge to you is that we are here to help you learn, not to insult or belittle you for learning.
+
+Being an open source contributor doesn't just mean writing code, either. You can help out by writing documentation, tests, or even giving feedback about the project (and yes - that includes giving feedback about the contribution process). Some of these contributions may be the most valuable to the project as a whole, because you're coming to the project with fresh eyes, so you can see the errors and assumptions that seasoned contributors have glossed over.
+
+So - don't be afraid to contribute. If you've gotten this far, you've demonstrated you have an interest in contributing - and that's all you need. We can help you the rest of the way.
+
+About Batavia
+-------------
 
 The idea behind Batavia is to take Python bytecode, and ship it to a browser where it runs in a Javascript implementation of the Python virtual machine. 
 
@@ -6,7 +24,7 @@ This means it is possible to write web applications 100% in Python - so those ne
 
 In the following instructions, I’m going to assume you’re familiar with Github and making pull requests. I'm also going to assume some entry level Python and JavaScript; if anything I describe here doesn’t make sense, don’t worry - I’m more than happy to fill in the gaps. At this point, I don’t know what you don’t know :-)
 
-I’m also going to assume that you’re interested in contributing code; if your interests/skills are elsewhere (e.g., testing, documentation), let me know, and I can make some other suggestions.
+This tutorial is also going to focus on code contributions. If your interests/skills are elsewhere (e.g., testing, documentation), let me know, and I can make some other suggestions.
 
 Before you make your first contribution, I’d suggest taking Batavia for a spin. The instructions on the project page *should* be enough, with one exception: instead of running “pip install batavia”, I’d suggest forking the project on Github, checking out that fork, and then running `pip install -e .` from the root directory. That will mean you’ll have the most recent version of the code, and you’ll have a Github repository ready to work in, too.
 
