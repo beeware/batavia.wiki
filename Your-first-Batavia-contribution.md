@@ -32,9 +32,9 @@ Once you’ve got Batavia working, you’ll be ready to make your first code con
 
 In order to implement a full Python virtual machine, Batavia needs to implement all the eccentricities of Python behaviour. For example, Python allows you to multiply a string by an integer, resulting in a duplicated string (e.g., “foo” * 3 => “foofoofoo”). Javascript behavior can be quite different, depending on circumstances - so we need to provide a library that implements the desired Python beheavior.
 
-That particular example (string times number) is already implemented - see:
+That particular example (string times number) is already implemented - see the `__mul__` function definition in:
 
-https://github.com/pybee/batavia/blob/master/batavia/utils.js#L311
+https://github.com/pybee/batavia/blob/master/batavia/types/Str.js
 
 This implements the multiply operator. It’s implemented in Javascript, but it implements Python behavior - for *some* data types.
 
