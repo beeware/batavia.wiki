@@ -30,13 +30,13 @@ Before you make your first contribution, I’d suggest taking Batavia for a spin
 
 Once you’ve got Batavia working, you’ll be ready to make your first code contribution. The [contribution guide](http://batavia.readthedocs.io/en/latest/internals/contributing.html) will guide you through the process of setting up your development environment. Work through that guide until you can run the Batavia test suite - once you've been able to run the test suite without any failures, you're ready to add some new code to the Batavia codebase.
 
-In order to implement a full Python virtual machine, Batavia needs to implement all the eccentricities of Python behaviour. For example, Python allows you to multiply a string by an integer, resulting in a duplicated string (e.g., “foo” * 3 => “foofoofoo”). Javascript behavior can be quite different, depending on circumstances - so we need to provide a library that implements the desired Python beheavior.
+In order to implement a full Python virtual machine, Batavia needs to implement all the eccentricities of Python behaviour. For example, Python allows you to multiply a string by an integer, resulting in a duplicated string (e.g., “foo” * 3 => “foofoofoo”). Javascript behaviour can be quite different, depending on circumstances - so we need to provide a library that implements the desired Python behaviour.
 
 That particular example (string times number) is already implemented - see the `__mul__` function definition in:
 
 https://github.com/pybee/batavia/blob/master/batavia/types/Str.js
 
-This implements the multiply operator. It’s implemented in Javascript, but it implements Python behavior - for *some* data types.
+This implements the multiply operator. It’s implemented in Javascript, but it implements Python behaviour - for *some* data types.
 
 If you then look at:
 
